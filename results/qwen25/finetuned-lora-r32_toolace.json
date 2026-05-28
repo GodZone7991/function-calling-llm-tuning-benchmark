@@ -1,0 +1,8 @@
+{
+  "model": "finetuned-lora-r32",
+  "call_rate": 1.0,
+  "accuracy": 0.9685534591194969,
+  "made_call": 159,
+  "correct": 154,
+  "evaluated": 159
+}

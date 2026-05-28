@@ -1,0 +1,8 @@
+{
+  "model": "baseline-3b",
+  "call_rate": 0.9622641509433962,
+  "accuracy": 0.7044025157232704,
+  "made_call": 153,
+  "correct": 112,
+  "evaluated": 159
+}

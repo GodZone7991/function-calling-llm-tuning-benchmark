@@ -1,0 +1,7 @@
+{
+  "model": "baseline-qwen2.5-7b",
+  "accuracy": 0.025,
+  "correct": 10,
+  "total": 400,
+  "eval_method": "native_tools_api"
+}

@@ -1,0 +1,70 @@
+{
+  "config": "qwen3_8b",
+  "results": {
+    "1": {
+      "concurrency": 1,
+      "throughput_tok_s": 136.6,
+      "req_s": 6.52,
+      "ttft_p50_ms": 16.9,
+      "ttft_p99_ms": 19.7,
+      "tpot_p50_ms": 6.8,
+      "tpot_p99_ms": 7.1,
+      "latency_p99_ms": 349.8,
+      "success_rate": 1.0,
+      "total_tokens": 4188,
+      "wall_time_s": 30.67
+    },
+    "8": {
+      "concurrency": 8,
+      "throughput_tok_s": 799.2,
+      "req_s": 38.16,
+      "ttft_p50_ms": 20.2,
+      "ttft_p99_ms": 30.7,
+      "tpot_p50_ms": 9.2,
+      "tpot_p99_ms": 10.5,
+      "latency_p99_ms": 466.6,
+      "success_rate": 1.0,
+      "total_tokens": 4188,
+      "wall_time_s": 5.24
+    },
+    "16": {
+      "concurrency": 16,
+      "throughput_tok_s": 1346.6,
+      "req_s": 64.31,
+      "ttft_p50_ms": 20.8,
+      "ttft_p99_ms": 47.8,
+      "tpot_p50_ms": 10.9,
+      "tpot_p99_ms": 12.1,
+      "latency_p99_ms": 564.4,
+      "success_rate": 1.0,
+      "total_tokens": 4188,
+      "wall_time_s": 3.11
+    },
+    "32": {
+      "concurrency": 32,
+      "throughput_tok_s": 2245.9,
+      "req_s": 107.25,
+      "ttft_p50_ms": 26.0,
+      "ttft_p99_ms": 72.9,
+      "tpot_p50_ms": 12.8,
+      "tpot_p99_ms": 14.5,
+      "latency_p99_ms": 631.0,
+      "success_rate": 1.0,
+      "total_tokens": 4188,
+      "wall_time_s": 1.86
+    },
+    "64": {
+      "concurrency": 64,
+      "throughput_tok_s": 2516.9,
+      "req_s": 120.2,
+      "ttft_p50_ms": 140.8,
+      "ttft_p99_ms": 446.0,
+      "tpot_p50_ms": 11.8,
+      "tpot_p99_ms": 26.2,
+      "latency_p99_ms": 964.8,
+      "success_rate": 1.0,
+      "total_tokens": 4188,
+      "wall_time_s": 1.66
+    }
+  }
+}
